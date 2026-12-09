@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Piedmont Business Alliance</title>
-<meta name="description" content="Piedmont Business Alliance connects homeowners across the Virginia Piedmont with local service businesses: HVAC, plumbing, electrical, roofing, paving, painting, lawn care, landscaping, tree work and seamless gutters.">
+<meta name="description" content="Piedmont Business Alliance connects homeowners across the Virginia Piedmont with local service businesses: HVAC, plumbing, electrical, roofing, paving, painting, lawn care, landscaping, tree work, seamless gutters, general contracting, custom home building, auto repair, and motorcycle, ATV and UTV repair.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;600;700&display=swap">
@@ -94,6 +94,10 @@ form.req button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 .notice{border:1px dashed var(--sun);background:var(--sun-soft);color:var(--ink);border-radius:8px;padding:12px 14px;font-size:.95rem}
 .notice[hidden]{display:none}
 
+.mission{border-left:4px solid var(--sun);padding-left:20px;gap:14px;display:flex;flex-direction:column}
+.mission blockquote{margin:0;font:500 clamp(1.25rem,3vw,1.6rem)/1.4 var(--display);max-width:34em;text-wrap:pretty}
+.mission .tag{font-weight:700;color:var(--ridge)}
+
 .join{margin-top:56px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--sun);border-radius:12px;padding:30px;display:flex;flex-direction:column;gap:16px}
 .join p{color:var(--muted)}
 
@@ -128,6 +132,7 @@ footer p{max-width:none}
     </a>
     <nav aria-label="Sections">
       <a href="#request">Find a pro</a>
+      <a href="#mission">Mission</a>
       <a href="#trades">Trades</a>
       <a href="#members">For businesses</a>
       <a href="#meetings">Meetings</a>
@@ -151,14 +156,22 @@ footer p{max-width:none}
       </svg>
     </div>
 
+    <section id="mission">
+      <div class="mission">
+        <span class="eyebrow">Our mission</span>
+        <blockquote>Piedmont Business Alliance connects homeowners across the Virginia Piedmont with trusted local service businesses, and connects those businesses with each other. Members meet face to face, vouch for one another's work, and share leads so that local jobs stay with local people.</blockquote>
+        <p class="tag">Local trades. Trusted referrals. Leads that stay in the Piedmont.</p>
+      </div>
+    </section>
+
     <section id="trades">
       <div class="intro">
         <span class="eyebrow">Trades</span>
-        <h2>Ten trades, one place to ask</h2>
+        <h2>Fourteen trades, one place to ask</h2>
         <p>Our members cover the jobs homeowners call about most.</p>
       </div>
       <ul class="trades">
-        <li>HVAC</li><li>Plumbing</li><li>Electrical</li><li>Roofing</li><li>Paving</li><li>Painting</li><li>Lawn care</li><li>Landscaping</li><li>Tree work</li><li>Seamless gutters</li>
+        <li>HVAC</li><li>Plumbing</li><li>Electrical</li><li>Roofing</li><li>Paving</li><li>Painting</li><li>Lawn care</li><li>Landscaping</li><li>Tree work</li><li>Seamless gutters</li><li>General contractor</li><li>Custom home builder</li><li>Auto technician</li><li>Motorcycle, ATV &amp; UTV repair</li>
       </ul>
     </section>
 
@@ -187,7 +200,7 @@ footer p{max-width:none}
         <div class="field"><label for="req-trade">Trade needed</label>
           <select id="req-trade" name="trade" required>
             <option value="">Choose a trade</option>
-            <option>HVAC</option><option>Plumbing</option><option>Electrical</option><option>Roofing</option><option>Paving</option><option>Painting</option><option>Lawn care</option><option>Landscaping</option><option>Tree work</option><option>Seamless gutters</option>
+            <option>HVAC</option><option>Plumbing</option><option>Electrical</option><option>Roofing</option><option>Paving</option><option>Painting</option><option>Lawn care</option><option>Landscaping</option><option>Tree work</option><option>Seamless gutters</option><option>General contractor</option><option>Custom home builder</option><option>Auto technician</option><option>Motorcycle, ATV &amp; UTV repair</option>
           </select>
         </div>
         <div class="field wide"><label for="req-job">What do you need done?</label><textarea id="req-job" name="job" required></textarea></div>
